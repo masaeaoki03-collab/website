@@ -1,11 +1,348 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ja">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+<title>HELLO SWITCH</title>
+
+<style>
+:root {
+  --main:#1e293b;
+  --accent:#2563eb;
+  --sub:#10b981;
+}
+
+body {
+  margin:0;
+  font-family: "Helvetica Neue", sans-serif;
+  color:#333;
+  line-height:1.7;
+}
+
+.container {
+  width:90%;
+  max-width:1100px;
+  margin:auto;
+}
+
+/* ================= FV ================= */
+.fv {
+  background:linear-gradient(135deg,#0f172a,#1e293b);
+  color:#fff;
+  padding:100px 0;
+}
+
+.fv-flex {
+  display:flex;
+  gap:40px;
+  align-items:center;
+}
+
+.fv-text {
+  flex:1;
+}
+
+.fv h1 {
+  font-size:36px;
+  margin-bottom:20px;
+}
+
+.fv strong {
+  color:#facc15;
+}
+
+.fv p {
+  opacity:.9;
+  margin-bottom:25px;
+}
+
+.cta {
+  display:inline-block;
+  padding:15px 28px;
+  border-radius:6px;
+  font-weight:bold;
+  margin-right:10px;
+}
+
+.cta-main {
+  background:var(--accent);
+  color:#fff;
+}
+
+.cta-sub {
+  background:var(--sub);
+  color:#fff;
+}
+
+.badge {
+  margin-top:15px;
+  font-size:14px;
+  background:#facc15;
+  color:#000;
+  padding:8px 12px;
+  display:inline-block;
+}
+
+/* ================= 共感 ================= */
+.problem {
+  padding:70px 0;
+}
+
+.problem ul {
+  list-style:none;
+  padding:0;
+}
+
+.problem li {
+  margin-bottom:12px;
+  font-size:18px;
+}
+
+/* ================= 実績 ================= */
+.stats {
+  background:#f1f5f9;
+  padding:60px 0;
+  text-align:center;
+}
+
+.stats-grid {
+  display:flex;
+  gap:30px;
+  justify-content:center;
+}
+
+.stat {
+  flex:1;
+}
+
+.stat h2 {
+  font-size:32px;
+  color:var(--accent);
+}
+
+/* ================= 特徴 ================= */
+.features {
+  padding:70px 0;
+}
+
+.feature-grid {
+  display:flex;
+  gap:20px;
+}
+
+.card {
+  flex:1;
+  background:#fff;
+  padding:25px;
+  border-radius:10px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.05);
+}
+
+/* ================= 講師 ================= */
+.teacher {
+  background:#f8fafc;
+  padding:70px 0;
+}
+
+.teacher-box {
+  display:flex;
+  gap:30px;
+  align-items:center;
+}
+
+/* ================= 声 ================= */
+.voice {
+  padding:70px 0;
+}
+
+.voice-box {
+  background:#f1f5f9;
+  padding:20px;
+  margin-bottom:20px;
+  border-radius:8px;
+}
+
+/* ================= CTA ================= */
+.cta-section {
+  background:#0f172a;
+  color:#fff;
+  padding:80px 0;
+  text-align:center;
+}
+
+/* ================= 固定CTA ================= */
+.fixed-cta {
+  position:fixed;
+  bottom:0;
+  width:100%;
+  background:#fff;
+  padding:10px;
+  display:none;
+  box-shadow:0 -3px 10px rgba(0,0,0,0.1);
+}
+
+.fixed-cta a {
+  display:block;
+  text-align:center;
+  background:var(--accent);
+  color:#fff;
+  padding:15px;
+  border-radius:6px;
+}
+
+/* ================= レスポンシブ ================= */
+@media(max-width:768px){
+  .fv-flex,
+  .feature-grid,
+  .teacher-box,
+  .stats-grid {
+    flex-direction:column;
+  }
+
+  .fv h1 {
+    font-size:26px;
+  }
+
+  .fixed-cta {
+    display:block;
+  }
+}
+</style>
 </head>
+
 <body>
-    
+
+<!-- FV -->
+<section class="fv">
+<div class="container fv-flex">
+
+<div class="fv-text">
+<h1>
+<strong>86%が3ヶ月で変化</strong><br>
+会議で話せる英語を、最短で。
+</h1>
+
+<p>
+ビジネス英語に特化したマンツーマン指導。<br>
+「わかる」ではなく「使える」へ。
+</p>
+
+<a href="#cta" class="cta cta-main">無料カウンセリング予約</a>
+<a href="#cta" class="cta cta-sub">無料PDFを受け取る</a>
+
+<div class="badge">先着20名限定プレゼント</div>
+</div>
+
+</div>
+</section>
+
+<!-- 悩み -->
+<section class="problem container">
+<h2>こんな課題、ありませんか？</h2>
+<ul>
+<li>会議で発言できず、チャンスを逃している</li>
+<li>英語メールに時間がかかりすぎる</li>
+<li>TOEICはあるのに話せない</li>
+</ul>
+</section>
+
+<!-- 実績 -->
+<section class="stats">
+<div class="container stats-grid">
+<div class="stat">
+<h2>86%</h2>
+<p>3ヶ月以内に会議で発言</p>
+</div>
+<div class="stat">
+<h2>91%</h2>
+<p>継続率</p>
+</div>
+<div class="stat">
+<h2>300名+</h2>
+<p>指導実績</p>
+</div>
+</div>
+</section>
+
+<!-- 特徴 -->
+<section class="features container">
+<h2>選ばれる理由</h2>
+
+<div class="feature-grid">
+<div class="card">
+<h3>実務特化</h3>
+<p>現場でそのまま使える英語に集中</p>
+</div>
+
+<div class="card">
+<h3>録画復習</h3>
+<p>何度でも見返して定着</p>
+</div>
+
+<div class="card">
+<h3>マンツーマン</h3>
+<p>弱点に直撃する指導</p>
+</div>
+</div>
+</section>
+
+<!-- 講師 -->
+<section class="teacher">
+<div class="container teacher-box">
+<div>
+<h2>講師紹介</h2>
+<p>
+田辺 修平<br>
+元外資コンサル / TOEIC満点<br>
+担当300名以上
+</p>
+</div>
+</div>
+</section>
+
+<!-- 声 -->
+<section class="voice container">
+<h2>受講生の声</h2>
+
+<div class="voice-box">
+<p><strong>営業 32歳</strong><br>
+会議で初めて自分から発言できました。
+</p>
+</div>
+
+<div class="voice-box">
+<p><strong>企画 28歳</strong><br>
+英語メールのストレスがなくなりました。
+</p>
+</div>
+
+</section>
+
+<!-- CTA -->
+<section id="cta" class="cta-section">
+<div class="container">
+<h2>まずは無料カウンセリングへ</h2>
+<p>あなたの課題を45分で明確にします</p>
+
+<a href="#" class="cta cta-main">今すぐ予約する</a>
+</div>
+</section>
+
+<!-- 固定CTA -->
+<div class="fixed-cta">
+<a href="#">無料カウンセリング予約</a>
+</div>
+
+<script>
+// スクロールでCTA強調
+window.addEventListener("scroll",()=>{
+  const cta=document.querySelector(".fixed-cta");
+  if(window.scrollY>500){
+    cta.style.display="block";
+  }
+});
+</script>
+
 </body>
 </html>
